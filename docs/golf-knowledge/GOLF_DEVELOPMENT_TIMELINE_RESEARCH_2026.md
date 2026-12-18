@@ -1,11 +1,13 @@
 # Golf Development Timeline — Research & Knowledge Architecture (2026)
 
-**Status:** Research draft · created 2026-12-18 · ready for owner/source review.  
+**Status:** Research draft · created 2026-12-18 · updated after a second source pass. Read [the session-level conversation re-audit](GOLF_CONVERSATION_MILESTONES_REAUDIT_2026.md) before treating monthly summaries as complete.  
 **Purpose:** Give ForgeFit Golf a dated, evidence-aware learning history that can later become an interactive timeline. **Not an app implementation, handicap certification or technical diagnosis.**
 
 > **Privacy boundary:** This repository is public. The previously approved rule is to keep personal scores, handicap estimates, original chat exports, individual swing metrics, images, fitting sheets, coach notes and videos in **private user records**. This file records the learning milestones and the structure required to connect them to private data; it deliberately does not publish the player's detailed scorecard history.
 
 ## 1. What the conversation audit establishes
+
+**Correction from the user, December 18:** April 2026 marks the beginning of serious golf study **because lessons began and personal clubs were acquired**. The earlier timeline omitted several dated sessions and breakthroughs. The companion re-audit contains separate checkpoints for April 11, April 13, April 23, June 25, September 3/5/6, October 19/25, and November 14/24–26, while retaining source limitations. This summary must not erase those events.
 
 This chronology combines the current conversation, earlier conversation-index summaries and the existing `docs/golf-knowledge/` audit. **It is not a complete line-by-line export of every chat**, and exact dates for individual practice sessions should be confirmed against their original records before they become canonical.
 
@@ -104,6 +106,8 @@ golf-private-records/
 Public ForgeFit documentation may link to **schema definitions** and anonymized teaching examples, never private object URLs.
 
 ## 7. Research to complete before integrating a timeline UI
+
+**Session-level priority:** use [the milestone re-audit](GOLF_CONVERSATION_MILESTONES_REAUDIT_2026.md) as the chronology research companion. The broad month table above is only an orientation, not a complete historical record.
 
 1. Obtain original conversation export or original dated threads for disambiguation; compare against recovered summaries.
 2. Reconstruct first *real* handicap record from scorecard/GHIN history, rather than guessing from reported scores.
